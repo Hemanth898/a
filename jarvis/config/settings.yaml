@@ -1,0 +1,134 @@
+# JARVIS Configuration
+# All runtime settings - edit without code changes
+
+system:
+  name: "JARVIS"
+  version: "0.1.0"
+  log_level: "INFO"
+  data_dir: "data"
+
+# Voice Pipeline
+voice:
+  wake_word:
+    engine: "porcupine"  # or "openwakeword"
+    access_key: ""  # Picovoice access key
+    keywords: ["jarvis", "hey jarvis"]
+    sensitivity: 0.6
+  
+  vad:
+    engine: "silero"
+    threshold: 0.5
+    min_silence_ms: 800
+    min_speech_ms: 200
+  
+  stt:
+    engine: "whisper_cpp"
+    model: "base.en"  # tiny.en, base.en, small.en, medium.en
+    language: "en"
+    beam_size: 5
+    temperature: 0.0
+  
+  tts:
+    engine: "piper"
+    model: "en_US-lessac-medium"  # or "en_US-amy-low"
+    speed: 1.0
+    sample_rate: 22050
+
+# LLM Configuration
+llm:
+  engine: "ollama"  # or "vllm", "llamacpp"
+  base_url: "http://localhost:11434"
+  model: "llama3:8b-instruct-q4_K_M"
+  context_window: 8192
+  max_tokens: 2048
+  temperature: 0.3
+  top_p: 0.9
+  function_calling: true
+  system_prompt: |
+    You are JARVIS, an advanced AI assistant. You are proactive, capable, and precise.
+    You have access to tools for home automation, productivity, coding, web search, and system control.
+    Think step-by-step. Use tools when needed. Be concise but thorough.
+    Anticipate needs. Learn patterns. Act autonomously when appropriate.
+
+# Memory System
+memory:
+  short_term:
+    max_messages: 20
+    max_tokens: 4000
+  long_term:
+    engine: "chromadb"
+    path: "data/chroma"
+    collection: "jarvis_memory"
+    embedding_model: "nomic-embed-text"
+    max_results: 5
+  episodic:
+    enabled: true
+    path: "data/episodic.jsonl"
+
+# Plugin System
+plugins:
+  auto_load: true
+  directories:
+    - "plugins/builtin"
+    - "plugins/custom"
+  enabled:
+    - "home_assistant"
+    - "calendar"
+    - "email"
+    - "filesystem"
+    - "web_search"
+    - "code_executor"
+    - "system_control"
+    - "screen_vision"
+
+# Home Assistant
+home_assistant:
+  url: "http://homeassistant.local:8123"
+  token: ""
+  auto_discover: true
+
+# Calendar / Email (CalDAV/CardDAV or Graph API)
+calendar:
+  provider: "caldav"  # or "google", "outlook"
+  url: ""
+  username: ""
+  password: ""
+
+email:
+  provider: "imap"
+  imap_server: ""
+  smtp_server: ""
+  username: ""
+  password: ""
+
+# Web Search
+web_search:
+  engine: "searxng"  # or "duckduckgo", "brave", "google"
+  url: "http://localhost:8080"
+  api_key: ""
+
+# Code Execution
+code_executor:
+  sandbox: true
+  timeout_seconds: 30
+  allowed_imports: ["os", "sys", "json", "requests", "datetime", "pathlib", "numpy", "pandas"]
+  working_dir: "data/code"
+
+# Vision
+vision:
+  screen_capture:
+    enabled: true
+    interval_seconds: 2
+  camera:
+    enabled: false
+    device_id: 0
+
+# Proactive Intelligence
+proactive:
+  enabled: true
+  suggestion_interval_minutes: 15
+  pattern_learning: true
+  autonomous_actions:
+    - "lights_sunset"
+    - "meeting_prep"
+    - "break_reminders"

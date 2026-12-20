@@ -1,0 +1,62 @@
+# JARVIS Dependencies
+# Core
+pyyaml>=6.0
+python-dotenv>=1.0
+
+# Event/Async
+# (built-in asyncio)
+
+# Configuration
+# (built-in dataclasses, pathlib)
+
+# Voice Pipeline
+pvporcupine>=3.0  # Wake word (requires Picovoice access key)
+# OR: openwakeword>=0.3  # Open source alternative
+silero-vad>=5.0  # VAD
+whisper-cpp-python>=1.0  # STT
+piper-tts>=1.0  # TTS
+sounddevice>=0.4  # Audio I/O
+
+# LLM
+ollama>=0.2  # Ollama client
+# OR: openai>=1.0  # For vLLM/OpenAI compatible
+# OR: llama-cpp-python>=0.2  # For local GGUF
+
+# Memory
+chromadb>=0.4  # Vector DB
+# sentence-transformers>=2.2  # Embeddings (optional, uses hash fallback)
+
+# Plugins - Home Assistant
+aiohttp>=3.9
+# caldav>=1.2  # Calendar
+
+# Plugins - Email
+# (built-in imaplib, smtplib, email)
+
+# Plugins - Filesystem
+watchdog>=3.0  # File watching
+
+# Plugins - Web Search
+beautifulsoup4>=4.12
+lxml>=4.9
+
+# Plugins - Code Executor
+# (built-in subprocess, tempfile)
+
+# Plugins - System Control
+psutil>=5.9
+pycaw>=20230530  # Windows audio (Windows only)
+comtypes>=1.2  # Windows COM (Windows only)
+pywin32>=306  # Windows APIs (Windows only)
+
+# Plugins - Screen Vision
+mss>=9.0  # Screen capture
+Pillow>=10.0  # Image processing
+pytesseract>=0.3  # OCR (requires tesseract binary)
+opencv-python>=4.8  # Template matching
+
+# Development
+pytest>=7.0
+pytest-asyncio>=0.21
+black>=23.0
+ruff>=0.1

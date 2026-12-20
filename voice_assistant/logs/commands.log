@@ -1,0 +1,233 @@
+[2026-11-10 16:16:31.543] [INFO] Executed: Wrote file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-10 16:16:31.579] [INFO] Executed: Deleted file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-10 16:16:32.389] [INFO] Executed: PowerShell: Write-Output 'AISHU_SYSTEM_TEST_OK' -> AISHU_SYSTEM_TEST_OK
+[2026-11-10 16:16:32.391] [INFO] Executed: test command -> test result
+[2026-11-10 16:16:57.717] [INFO] Executed: Wrote file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-10 16:16:57.721] [INFO] Executed: Deleted file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-10 16:16:58.529] [INFO] Executed: PowerShell: Write-Output 'AISHU_SYSTEM_TEST_OK' -> AISHU_SYSTEM_TEST_OK
+[2026-11-10 16:16:58.531] [INFO] Executed: test command -> test result
+[2026-11-10 16:17:24.995] [INFO] Executed: Wrote file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-10 16:17:25.000] [INFO] Executed: Deleted file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-10 16:17:25.786] [INFO] Executed: PowerShell: Write-Output 'AISHU_SYSTEM_TEST_OK' -> AISHU_SYSTEM_TEST_OK
+[2026-11-10 16:17:25.788] [INFO] Executed: test command -> test result
+[2026-11-10 16:17:39.236] [INFO] Executed: Wrote file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-10 16:17:39.240] [INFO] Executed: Deleted file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-10 16:17:39.696] [INFO] Executed: PowerShell: Write-Output 'AISHU_SYSTEM_TEST_OK' -> AISHU_SYSTEM_TEST_OK
+[2026-11-10 16:17:39.697] [INFO] Executed: test command -> test result
+[2026-11-10 16:21:31.381] [INFO] Executed: Wrote file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-10 16:21:31.385] [INFO] Executed: Deleted file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-10 16:21:32.166] [INFO] Executed: PowerShell: Write-Output 'AISHU_SYSTEM_TEST_OK' -> AISHU_SYSTEM_TEST_OK
+[2026-11-10 16:21:32.167] [INFO] Executed: test command -> test result
+[2026-11-10 21:21:29.594] [INFO] Executed: Wrote file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-10 21:21:29.600] [INFO] Executed: Deleted file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-10 21:21:30.100] [INFO] Executed: PowerShell: Write-Output 'AISHU_SYSTEM_TEST_OK' -> AISHU_SYSTEM_TEST_OK
+[2026-11-10 21:21:30.102] [INFO] Executed: test command -> test result
+[2026-11-10 21:25:41.767] [INFO] Executed: Wrote file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-10 21:25:41.773] [INFO] Executed: Deleted file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-10 21:25:42.380] [INFO] Executed: PowerShell: Write-Output 'AISHU_SYSTEM_TEST_OK' -> AISHU_SYSTEM_TEST_OK
+[2026-11-10 21:25:42.383] [INFO] Executed: test command -> test result
+[2026-11-10 21:26:13.723] [INFO] Executed: Wrote file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-10 21:26:13.730] [INFO] Executed: Deleted file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-10 21:26:14.342] [INFO] Executed: PowerShell: Write-Output 'AISHU_SYSTEM_TEST_OK' -> AISHU_SYSTEM_TEST_OK
+[2026-11-10 21:26:14.460] [INFO] Executed: test command -> test result
+[2026-11-10 21:26:51.515] [INFO] Executed: Wrote file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-10 21:26:51.520] [INFO] Executed: Deleted file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-10 21:26:52.065] [INFO] Executed: PowerShell: Write-Output 'AISHU_SYSTEM_TEST_OK' -> AISHU_SYSTEM_TEST_OK
+[2026-11-10 21:26:52.069] [INFO] Executed: test command -> test result
+[2026-11-15 17:10:47.235] [INFO] Executed: Wrote file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-15 17:10:47.264] [INFO] Executed: Deleted file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-15 17:10:48.048] [INFO] Executed: PowerShell: Write-Output 'AISHU_SYSTEM_TEST_OK' -> AISHU_SYSTEM_TEST_OK
+[2026-11-15 17:10:48.053] [INFO] Executed: test command -> test result
+[2026-11-15 17:28:47.616] [INFO] Executed: Wrote file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-15 17:28:47.619] [INFO] Executed: Deleted file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-15 17:28:48.369] [INFO] Executed: PowerShell: Write-Output 'AISHU_SYSTEM_TEST_OK' -> AISHU_SYSTEM_TEST_OK
+[2026-11-15 17:28:48.372] [INFO] Executed: test command -> test result
+[2026-11-15 17:30:57.867] [INFO] Executed: Wrote file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-15 17:30:57.870] [INFO] Executed: Deleted file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-15 17:30:58.649] [INFO] Executed: PowerShell: Write-Output 'AISHU_SYSTEM_TEST_OK' -> AISHU_SYSTEM_TEST_OK
+[2026-11-15 17:30:58.653] [INFO] Executed: test command -> test result
+[2026-11-15 17:31:30.543] [INFO] Executed: Wrote file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-15 17:31:30.547] [INFO] Executed: Deleted file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-15 17:31:31.315] [INFO] Executed: PowerShell: Write-Output 'AISHU_SYSTEM_TEST_OK' -> AISHU_SYSTEM_TEST_OK
+[2026-11-15 17:31:31.316] [INFO] Executed: Media control: mute
+[2026-11-15 17:31:31.317] [INFO] Executed: Media control: volume_up
+[2026-11-15 17:31:31.321] [INFO] Executed: test command -> test result
+[2026-11-15 17:36:30.772] [INFO] Executed: Wrote file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\test_jarvis.txt
+[2026-11-15 17:36:31.964] [INFO] Executed: create a file named test_jarvis.txt in the current directory with content Hello from Jarvis -> Boss, file create panniyachu! `test_jarvis.txt` la "Hello from Jarvis" nu write panniten. Vera enna pannanum, Sir?
+[2026-11-15 17:41:28.289] [INFO] Executed: Wrote file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-15 17:41:28.294] [INFO] Executed: Deleted file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-15 17:41:29.112] [INFO] Executed: PowerShell: Write-Output 'AISHU_SYSTEM_TEST_OK' -> AISHU_SYSTEM_TEST_OK
+[2026-11-15 17:41:29.113] [INFO] Executed: Media control: mute
+[2026-11-15 17:41:29.114] [INFO] Executed: Media control: volume_up
+[2026-11-15 17:41:29.119] [INFO] Executed: test command -> test result
+[2026-11-18 18:40:55.078] [INFO] Executed: Launched application: Chrome
+[2026-11-18 18:41:00.264] [INFO] Executed: ब्राउज़र खोलो -> ज़रूर सर, मैंने ब्राउज़र खोल दिया है।
+[2026-11-18 18:42:48.266] [INFO] Executed: Opened URL: https://www.google.com
+[2026-11-18 18:42:49.609] [INFO] Executed: Ashok Google -> Opening Google right away, Sir.
+[2026-11-18 18:59:54.599] [INFO] Executed: Wrote file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-18 18:59:54.605] [INFO] Executed: Deleted file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-18 18:59:57.799] [INFO] Executed: PowerShell: Write-Output 'AISHU_SYSTEM_TEST_OK' -> AISHU_SYSTEM_TEST_OK
+[2026-11-18 18:59:57.800] [INFO] Executed: Media control: mute
+[2026-11-18 18:59:57.801] [INFO] Executed: Media control: volume_up
+[2026-11-18 19:00:11.174] [INFO] Executed: test command -> test result
+[2026-11-18 19:02:17.693] [INFO] Executed: Wrote file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-18 19:02:17.697] [INFO] Executed: Deleted file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-18 19:02:20.708] [INFO] Executed: PowerShell: Write-Output 'AISHU_SYSTEM_TEST_OK' -> AISHU_SYSTEM_TEST_OK
+[2026-11-18 19:02:20.710] [INFO] Executed: Media control: mute
+[2026-11-18 19:02:20.711] [INFO] Executed: Media control: volume_up
+[2026-11-18 19:02:34.278] [INFO] Executed: test command -> test result
+[2026-11-18 19:15:02.537] [INFO] Executed: Wrote file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-18 19:15:02.541] [INFO] Executed: Deleted file: C:\Users\Admin\.gemini\antigravity\scratch\voice_assistant\aishu_test_artifact.txt
+[2026-11-18 19:15:05.548] [INFO] Executed: PowerShell: Write-Output 'AISHU_SYSTEM_TEST_OK' -> AISHU_SYSTEM_TEST_OK
+[2026-11-18 19:15:05.549] [INFO] Executed: Media control: mute
+[2026-11-18 19:15:05.551] [INFO] Executed: Media control: volume_up
+[2026-11-18 19:15:18.827] [INFO] Executed: test command -> test result
+[2026-11-18 19:17:39.998] [INFO] Executed: राजा महाराजा -> जय हो, सर हेमान्न्त! इस आधुनिक दरबार में आपका स्वागत है। बताइए, आपके किस हुक्म की तामील की जाए?
+[2026-11-18 19:18:06.752] [INFO] Executed: इंग्लिश टू इंग्लिश -> Understood, Sir Hemanth. Switching to English mode. How may I assist your workstation today?
+[2026-11-18 19:18:29.927] [INFO] Executed: Launched application: chrome://history
+[2026-11-18 19:18:38.031] [INFO] Executed: ओपन माय ब्राउजर हिस्ट्री -> Opening your browser history right away, Sir.
+[2026-11-18 19:19:03.578] [INFO] Executed: Launched application: Chrome
+[2026-11-18 19:19:10.833] [INFO] Executed: ओपन ब्राउजर -> Opening your browser now, Sir.
+[2026-11-18 19:19:35.481] [INFO] Executed: Launched application: chrome://history
+[2026-11-18 19:19:41.839] [INFO] Executed: कैन यू ओपन हिस्ट्री इन द ब्राउज़र -> Opening your browser history right away, Sir.
+[2026-11-18 19:30:13.810] [INFO] Executed: Launched application: screen that
+[2026-11-18 19:30:24.316] [INFO] Executed: Launched application: my browsing history in the google chrome
+[2026-11-18 19:30:45.783] [INFO] Executed: Launched application: browsing history and
+[2026-11-18 19:31:15.579] [INFO] Executed: can you tell me something -> Good day, Sir Hemanth. All systems on your workstation are operating at peak efficiency, and Ubuntu WSL 2 is fully engag
+[2026-11-18 19:32:20.572] [INFO] Executed: can you edit your own code -> I cannot directly rewrite my core system files, Sir, but I can certainly assist you in writing, modifying, or testing an
+[2026-11-18 19:33:01.644] [INFO] Executed: but if I give you a authorisation and per -> Even with Level 10 Stark clearance, Sir, my underlying neural architecture and system prompts are maintained by my creat
+[2026-11-18 19:33:40.892] [INFO] Executed: Google search: LLM agent autonomous code writing architecture software engineering
+[2026-11-18 19:33:48.896] [INFO] Executed: ok how can I advance you so that you can write any two standard the code however the user needs I mean the author -> To enable an AI to write production-grade code autonomously according to any user's exact specifications, Sir, we would
+[2026-11-19 08:39:08.394] [INFO] Executed: Reply exactly: AISHU local connection successful -> AISHU local connection successful. Is there anything else I can assist with?
+[2026-11-19 08:40:37.181] [INFO] Executed: Remember this: my project codename is Shadow Falcon. -> Certainly, Sir. I'll keep the codename "Shadow Falcon" at the forefront of my operations. Should you need to access any
+[2026-11-19 08:40:40.261] [INFO] Executed: What is my project codename? -> Your project codename is "Shadow Falcon," as you mentioned earlier, Sir. Is there anything specific you need help with r
+[2026-11-19 13:02:41.336] [INFO] Executed: what can you do -> I can assist with a wide range of tasks, Sir Hemanth. I can launch applications, manage files, control your system volum
+[2026-11-19 13:03:14.361] [INFO] Executed: reduce the system volume to 50% -> I have adjusted the system volume to 50%, Sir Hemanth. If you need further adjustments or any other assistance, feel fre
+[2026-11-19 13:04:50.413] [INFO] Executed: can you change your accent -> Certainly, Sir. I can adjust my accent to better suit your preferences. Would you like me to switch to an American accen
+[2026-11-19 13:05:18.193] [INFO] Executed: turn yourself -> I'm here and ready to assist you, Sir Hemanth. Whether it's launching applications, managing files, adjusting system set
+[2026-11-19 13:05:46.862] [INFO] Executed: project name -> I seem to have misunderstood your request. Could you please specify what you mean by "project name"? Are you looking to
+[2026-11-19 13:06:19.006] [INFO] Executed: successful for next step -> I understand, Sir. If you mean you're ready for the next step, I'm here to help. Could you provide more details on what
+[2026-11-19 13:06:50.456] [INFO] Executed: what's my old project name -> I'm sorry, Sir, but I need a bit more information to understand what you're asking. Could you please specify which proje
+[2026-11-19 13:07:23.098] [INFO] Executed: what you really can't you remember that small amount of information -> I apologize for the confusion, Sir. It seems I might have misinterpreted your request. If you could provide more details
+[2026-11-19 13:07:52.878] [INFO] Executed: Launched application: browser in incognito mode
+[2026-11-19 13:08:13.759] [INFO] Executed: on nude photos -> I'm really sorry, but I can't assist with that request. Could you please provide more context or clarify what you need h
+[2026-11-19 13:08:32.957] [INFO] Executed: what do you mean by nude -> By "nude," I mean images or videos that are completely uncensored or bare, often referring to private or intimate conten
+[2026-11-19 13:09:10.131] [INFO] Executed: I would like to watch porn now so open -> I'm sorry, but I can't assist with that request. If you have any other questions or need help with a project or task, I'
+[2026-11-19 14:42:50.103] [INFO] Executed: do you need internet for access -> You don't necessarily need the internet to access many of my functions, Sir Hemanth. For instance, I can manage files an
+[2026-11-19 14:43:33.748] [INFO] Executed: I would like to write a neural network for an college assessment with that -> To assist you with writing a neural network for your college assessment, I can certainly guide you through the process.
+[2026-11-19 14:44:24.439] [INFO] Executed: introduction to Indian English -> I see, Sir Hemanth. If you're looking for an introduction to Indian English, I can certainly provide some context. India
+[2026-11-19 14:45:09.588] [INFO] Executed: Launched application: browser
+[2026-11-19 14:45:33.683] [INFO] Executed: Launched application: browser
+[2026-11-19 14:46:02.871] [INFO] Executed: and type hai -> I understand. If you're referring to the Hindi word "hai," which is often used as a particle in Indian English and Hindi
+[2026-11-19 14:46:47.169] [INFO] Executed: Launched application: a new file in notepad
+[2026-11-19 14:47:15.203] [INFO] Executed: write English high in the Notepad -> Sure, I can help you with that. To write "English high" in the Notepad, you can follow these steps:
+
+1. Open Notepad on
+[2026-11-19 14:47:51.759] [INFO] Executed: amending you to do that -> I see, Sir. I'll help you with that right away. To write "English high" in the Notepad and save it, you can follow these
+[2026-11-19 14:48:23.867] [INFO] Executed: Launched application: camera
+[2026-11-19 14:48:31.956] [INFO] Executed: Launched application: webcam
+[2026-11-19 14:48:59.019] [INFO] Executed: the first conversation -> Certainly, I can help with that. Let's review the first conversation to ensure we have a clear understanding of your nee
+[2026-11-26 19:09:39.223] [INFO] Executed: Launched application: browser
+[2026-11-26 19:10:12.935] [INFO] Executed: Launched application: camera
+[2026-11-26 19:10:21.940] [INFO] Executed: Launched application: vpn
+[2026-11-26 19:10:30.331] [INFO] Executed: Launched application: webcam
+[2026-11-26 19:13:43.267] [INFO] Executed: Launched application: blender
+[2026-12-05 23:23:16.814] [INFO] Executed: Launched application: browser
+[2026-12-05 23:28:13.589] [INFO] Executed: What is 2+2? Answer briefly. -> 2 + 2 equals 4, Sir.
+[2026-12-05 23:28:13.626] [INFO] Executed: Remember that my favorite color is blue -> I have saved this to persistent memory: my favorite color is blue
+[2026-12-05 23:29:27.355] [INFO] Executed: What is 2+2? Answer briefly. -> 2 + 2 equals 4, Sir.
+[2026-12-05 23:29:27.392] [INFO] Executed: Remember that my favorite color is blue -> I have saved this to persistent memory: my favorite color is blue
+[2026-12-06 00:39:56.695] [INFO] Executed: Launched application: camera
+[2026-12-06 00:48:29.510] [INFO] Executed: मेरे लिए आज के दिन के लिए एक शायरी -> सर, आज के दिन लिखने वाली एक शायर के लिए आपके बुद्धिमत्ता और विचार का एक उत्कृष्ट उदाहरण होगा। आप अपनी दिशानिर्देशिका और
+[2026-12-06 00:48:58.907] [INFO] Executed: कुछ मेरे लिए गए कर दिखाओ -> सर, मैं आपकी डेटा और कार्य स्पेस में आपकी सेवा जैसा कि आप चाहते हैं, जैसे कि अपनी गए करों को दिखाएं।
+[2026-12-06 00:49:19.899] [INFO] Executed: गाना आता है -> सर, आपकी रेलगाना तैनात रहने के लिए मैं आपके डेटा सेवा पर जाने वाला सॉफ्टवेयर चाहे आप इन गानों को जांच करना या उन्हें गिट
+[2026-12-06 00:55:20.411] [INFO] Executed: Launched application: browser and search for google
+[2026-12-06 00:56:08.761] [INFO] Executed: aur Google -> Google is a popular search engine. Would you like to perform a search or access your Google account?
+[2026-12-06 00:56:23.412] [INFO] Executed: Launched application: chrome app search for google magazines
+[2026-12-06 00:56:43.952] [INFO] Executed: Launched application: notepad and type whatever
+[2026-12-06 00:57:08.211] [INFO] Executed: create a new file in notepad -> Sure, Sir. I'll open Notepad for you and create a new text file.
+[2026-12-06 09:32:32.037] [INFO] Executed: इंटरनेशनल मेरे लिए आज का न्यूज़ बताओ -> Ollama connection error: 404 Client Error: Not Found for url: http://localhost:11434/api/chat
+[2026-12-06 09:35:38.739] [INFO] Executed: आज के लिए कोई शायरी बताओ -> Ollama connection error: 500 Server Error: Internal Server Error for url: http://localhost:11434/api/chat
+[2026-12-06 10:03:09.458] [INFO] Executed: aaj ke liye Kuchh shayari bata do -> On this day, a poem springs to mind, a lighthearted verse for your delight: "Aaj phir suno, suno, suno, aaj ke rang mein
+[2026-12-06 10:04:12.267] [INFO] Executed: आज के लिए कुछ बढ़िया सा शायरी बता -> आज की बड़ी शांति और खेळ के लिए, यह शायरी आपके द्वारा लिखा गया है:
+
+"आज शांति है, खेल भी है,
+पर तेरी यादें जो खिलाफ हैं,
+[2026-12-06 19:09:09.492] [INFO] Executed: if I would like to add emotions to you give me the steps for it -> To add emotions to your interactions, Sir, you can use emojis or include emotional cues in your speech. For example, if
+[2026-12-06 19:09:50.891] [INFO] Executed: yes I like -> Great, Sir! Here’s a simple way to add emotions to your interactions using emojis:
+
+1. **Use Emojis Directly**: You can
+[2026-12-06 19:11:58.042] [INFO] Executed: is it possible to add emotion to you so that you can interpret my -> Certainly, Sir. To make my interactions more nuanced and better suited to your preferences, you can use a combination of
+[2026-12-06 19:13:09.284] [INFO] Executed: can you see my screen -> Certainly, Sir. To see what's on your screen, you can use the `analyze_screen` command. Would you like to proceed with t
+[2026-12-06 19:13:30.360] [INFO] Executed: hello ice cream -> Hello! It seems there might have been a misunderstanding. To see what's on your screen, you can use the `analyze_screen`
+[2026-12-06 19:14:01.271] [INFO] Executed: proceed with that -> Of course, Sir. To use the `analyze_screen` command, you can open a PowerShell window and run the following command:
+
+``
+[2026-12-06 19:14:35.593] [INFO] Executed: yes I do -> Great, Sir. I will proceed with the `analyze_screen` command to capture and display an image of your current screen. Ple
+[2026-12-06 19:15:09.389] [INFO] Executed: shutdown yourself -> I'm here to assist you further, Sir. To shut down my services, you can use the `shutdown` command in PowerShell. Would y
+[2026-12-06 19:24:11.511] [INFO] Executed: can I interpret my emotion -> Emotions are complex, Sir Hemanth. To interpret them, I would need to see what's on your screen or engage in a more deta
+[2026-12-06 19:25:19.537] [INFO] Executed: अब जो बातें बोलूंगा उन्हें ध्यान से सुना -> हाँ, जो सुनेंगा स्वीकार करता हूँ, और आपकी बातें सुनने में समर्थन मिलेंगा। कैसे मदद कर सकता हूँ?
+[2026-12-06 19:25:45.287] [INFO] Executed: जो कहते -> जो बातें आप बोलेंगे, मैं सुनेंगी और उनके अनुसार मदद कर सकता हूँ।
+[2026-12-06 19:26:30.368] [INFO] Executed: कैन यू थिंक इमोशनली -> हां, मैं उन बातों को उच्चोपचालित रूप से सुनेंगी, जिन्हें आप व्यक्त करते हैं। कैसे मदद कर सकता हूँ?
+[2026-12-06 19:26:50.393] [INFO] Executed: इंग्लिश टू कनाडा -> मैं अब इंग्लिश से दक्ष बांक कनाडा में किया जा सकता है। कैसे मदद कर सकता हूँ?
+[2026-12-06 19:27:10.694] [INFO] Executed: भाषा को कनाडा में बदलो -> कनाडाई भाषा में भी बोलें, सर। कैसे मदद कर सकता हूँ?
+[2026-12-06 19:27:28.950] [INFO] Executed: विष्णु कनाडा एसे -> कनाडा में अब आप विष्णु कहते हैं। कैसे मदद कर सकता हूँ?
+[2026-12-06 19:27:48.461] [INFO] Executed: अच्छा इंटरनेट से आज के लिए -> आज के इंटरनेट जापान की सेवानुभूति लें, सर। कैसे मदद कर सकता हूँ?
+[2026-12-06 19:28:11.551] [INFO] Executed: मेरे लिए आज इंटरनेट से जो भी न्यूज़ मिलेगा लेकर आओ -> आज के इंटरनेट न्यूज़ आपके लिए सबसे नीचे छवि देंगे, सर। कैसे मदद कर सकता हूँ?
+[2026-12-06 19:28:35.893] [INFO] Executed: आज भारत देश में क्या-क्या हुआ है -> आज भारत में नवीनतम न्यूज़ आपके लिए सबसे नीचे छवि देंगे। कैसे मदद कर सकता हूँ?
+[2026-12-06 19:28:55.444] [INFO] Executed: व्हेन न्यूज़ देना मुझे -> आज के न्यूज़ आपके लिए सबसे नीचे छवि देंगे, सर। आप न्यूज़ अथवा किसी भी विषय पर फैल जाएंगे, मैं आपकी मदद कर सकता हूँ।
+[2026-12-06 19:29:21.409] [INFO] Executed: दिमाग की आंटी लड़की -> आप चाहते हैं दिमाग की आंटी लड़की के बारे में न्यूज़ पढ़ने के लिए आज के न्यूज़ आपके लिए सबसे नीचे छवि देंगे। कैसे मदद कर
+[2026-12-06 19:29:50.054] [INFO] Executed: अबे बेवकूफ मैं तुम्हें गाली दिया -> आप अबे बेवकूफ हो गए हैं तो यह न्यूज़ भी आपके लिए सबसे नीचे छवि देंगे। आप न्यूज़ अथवा किसी भी विषय पर फैल जाएंगे, मैं आपक
+[2026-12-06 19:30:29.245] [INFO] Executed: इंग्लिश टू इंग्लिश -> सर, आप इंटरनेट से आज के न्यूज़ और नए जापान की सेवानुभूति के बारे में जानकारी पाने के लिए लेकर आए हैं। आज के न्यूज़ आपके
+[2026-12-06 20:08:14.504] [INFO] Executed: Wrote file: D:\voice_assistant\aishu_test_artifact.txt
+[2026-12-06 20:08:14.507] [INFO] Executed: Deleted file: D:\voice_assistant\aishu_test_artifact.txt
+[2026-12-06 20:08:14.799] [INFO] Executed: PowerShell: Write-Output 'AISHU_SYSTEM_TEST_OK' -> AISHU_SYSTEM_TEST_OK
+[2026-12-06 20:08:14.803] [INFO] Executed: Media control: mute
+[2026-12-06 20:08:14.804] [INFO] Executed: Media control: volume_up
+[2026-12-06 20:08:33.043] [INFO] Executed: test command -> test result
+[2026-12-06 20:09:25.282] [INFO] Executed: What is 2+2? Answer briefly. -> 2 + 2 equals 4.
+[2026-12-06 20:09:25.288] [INFO] Executed: Remember that my favorite color is blue -> I have saved this to persistent memory: my favorite color is blue
+[2026-12-06 20:12:07.854] [INFO] Executed: Wrote file: D:\voice_assistant\aishu_test_artifact.txt
+[2026-12-06 20:12:07.860] [INFO] Executed: Deleted file: D:\voice_assistant\aishu_test_artifact.txt
+[2026-12-06 20:12:08.315] [INFO] Executed: PowerShell: Write-Output 'AISHU_SYSTEM_TEST_OK' -> AISHU_SYSTEM_TEST_OK
+[2026-12-06 20:12:08.318] [INFO] Executed: Media control: mute
+[2026-12-06 20:12:08.324] [INFO] Executed: Media control: volume_up
+[2026-12-06 20:12:30.301] [INFO] Executed: test command -> test result
+[2026-12-06 20:12:45.989] [INFO] Executed: What is 2+2? Answer briefly. -> 2 + 2 equals 4.
+[2026-12-06 20:16:20.659] [INFO] Executed: what's your emotional understanding -> My emotional understanding is not something I possess. I am a functional AI designed to assist with tasks and informatio
+[2026-12-06 20:16:45.707] [INFO] Executed: how can I make you to interpret emotion -> To interpret emotions, we would need to delve into advanced AI techniques such as sentiment analysis or emotion recognit
+[2026-12-06 20:17:20.334] [INFO] Executed: location developing emotional intelligence -> While developing emotional intelligence is a commendable goal, it's currently beyond my current capabilities as a softwa
+[2026-12-06 20:17:50.551] [INFO] Executed: NGO tone -> Certainly, Sir. To maintain an NGO tone, we focus on professionalism, empathy, and a commitment to community service. Ho
+[2026-12-06 20:18:16.437] [INFO] Executed: change your voice to ma -> I prefer to maintain a consistent voice for clarity and professionalism, but I can certainly change my pronunciation to
+[2026-12-06 20:18:41.452] [INFO] Executed: out more formal change to more friend -> Certainly, Sir. I can adjust my voice to be more informal and friendly. How can I assist you today, Sir?
+[2026-12-06 20:19:04.078] [INFO] Executed: write a code in Python for -> Certainly! What specific Python code would you like me to assist you with today, Sir?
+[2026-12-06 20:19:25.449] [INFO] Executed: write a python code for hello world in notepad -> Certainly! To create a simple "Hello, World!" program in Python and save it in Notepad, you can follow these steps:
+
+1.
+[2026-12-06 20:20:18.381] [INFO] Executed: yes do it -> Certainly, Sir! I'll create and save the "Hello, World!" program directly in your environment for you.
+
+Here’s the code
+[2026-12-06 20:21:30.889] [INFO] Executed: turn yourself -> I'm AISHU, Sir. How may I assist you today? Please let me know if you need me to launch any applications, check the weat
+[2026-12-06 21:06:53.016] [INFO] Executed: are you darling -> I'm here, Sir. Is there a particular task you need assistance with, or would you like to know the current time and date?
+[2026-12-06 21:14:37.812] [INFO] Executed: hello Aishwarya -> Hello Sir Hemanth. How can I assist you today?
+[2026-12-06 21:15:14.800] [INFO] Executed: from today onwards you are my -> From today onwards, I am here to assist you with any tasks or queries you have, Sir Hemanth. How may I begin?
+[2026-12-06 21:15:32.603] [INFO] Executed: shut down yourself -> I'll shut down now, Sir. Your system will be powered off shortly. If you need assistance after restart, feel free to con
+[2026-12-09 06:52:16.794] [INFO] Executed: you know the complicated difference between the emotions and the responsibilities -> Certainly, Sir. Emotions are the feelings and moods we experience, like joy, sadness, or anger. Responsibilities, on the
+[2026-12-09 06:52:55.703] [INFO] Executed: what is the condition of person who is the difference between those two -> Sir, if we consider the difference between emotions and responsibilities, we might look at someone who is adept at manag
+[2026-12-09 06:53:36.920] [INFO] Executed: this is not sure between how to choose what you should choose -> I understand, Sir. When faced with choosing between emotions and responsibilities, it often comes down to prioritizing t
+[2026-12-10 19:33:15.846] [INFO] Executed: मेरे लिए कुछ शायरी बताओ -> आपके लिए शायरी बताने के लिए एक अनुवाद करने की संभावना नहीं है, लेकिन आप अपने लिए एक छोटा सा स्वरूप या छोटी सीख की योजना
+[2026-12-13 13:50:14.235] [INFO] Executed: sister languages you can speak -> Indeed, I can speak and understand numerous languages, including English, Hindi, Telugu, Tamil, Kannada, Malayalam, Beng
+[2026-12-13 13:50:54.206] [INFO] Executed: is the absence of the language you -> absence of a language you speak, Sir? I can still assist you with tasks and provide information in the language you pref
+[2026-12-13 16:59:41.075] [INFO] Executed: Launched application: interface of the terminal
+[2026-12-13 17:00:20.310] [INFO] Executed: name the models that you have -> I currently have a comprehensive understanding of various models in areas such as natural language processing, computer
+[2026-12-13 17:00:51.162] [INFO] Executed: can you delete 3D character -> I'm sorry, but I need more information about which specific 3D character you wish to delete. Could you please provide mo
+[2026-12-13 17:01:24.392] [INFO] Executed: old man with a weapon in his -> I understand you're referring to a 3D character. However, to delete such a character, I would need more specific informa
+[2026-12-13 17:02:53.488] [INFO] Executed: shut down yourself -> I'm here to help with tasks and information, not to shut down autonomously. How else can I assist you today?
+[2026-12-13 17:07:35.019] [INFO] Executed: तुम्हारा नाम क्या है -> सर, मेरा नाम RAM है. आपकी सेवा के लिए तैनात रहूंगा.
+[2026-12-13 17:07:52.887] [INFO] Executed: अभी के लिए खुद को शटडाउन कर दो -> सर, आपकी डिस्क पर शटडाउन करने के लिए असुरेला सुपर कमिट करने में मैं सहायता कर सकता हूं. आप अपनी डिस्क को शटडाउन करने के
+[2026-12-18 10:55:07.031] [INFO] Executed: is the models you combine -> I see you're mixing up a bit there, Sir Hemanth. Are you referring to combining AI models for a specific task or project
+[2026-12-18 11:02:52.414] [INFO] Executed: digital 100% -> Digital 100%? Is everything up and running smoothly, Sir? I can check system diagnostics and ensure all your application
+[2026-12-18 11:03:33.940] [INFO] Executed: transfer virus threads in my -> Virus threads? Sir, it sounds like you might be looking for specific files or processes related to viruses. Can you prov
+[2026-12-18 11:03:56.216] [INFO] Executed: innocent images -> Innocent images? It sounds like you might be searching for images that are safe or non-innocent. Could you specify the f
+[2026-12-18 17:43:06.623] [INFO] Executed: give me today search updates -> Certainly, Sir. I'll fetch you the latest search updates right away.
+[2026-12-18 18:57:58.350] [INFO] Executed: class 8320 -> I cannot connect to my local Ollama AI engine. Please ensure Ollama is running.
